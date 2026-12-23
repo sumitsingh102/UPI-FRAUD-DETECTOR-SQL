@@ -14,7 +14,7 @@ A single `AFTER INSERT` trigger (`TRG_HIGH_VALUE_ALERT`) monitors incoming trans
 1. **High-Value Transaction:** Amount `>= ₹50,000`.
 2. **Location Mismatch:** Transaction city differs from the account holder's `HOME_CITY`.
 3. **Late-Night Transaction:** Payments made between **12:00 AM and 5:00 AM**.
-4. **Rapid Repeat Transactions:** Multiple transactions from the same account within **10 minutes**.
+4. **Rapid Repeat Transactions:** Detects multiple transactions from the same account within a ±10-minute window.
 
 ## Analytical Queries Included
 - **Readable Alert Report:** Joins `ALERT_LOGS`, `ACCOUNT`, and `TRANSACTIONS` to show customer names, amounts, cities, and alert reasons.
