@@ -39,4 +39,3 @@ A single `AFTER INSERT` trigger (`TRG_HIGH_VALUE_ALERT`) monitors incoming trans
 - **Database:** Microsoft SQL Server (SQLEXPRESS)
 - **Tool:** SQL Server Management Studio (SSMS)
 - **Concepts:** Relational Schema Design, Foreign Keys, Triggers (`AFTER INSERT`), `JOIN`, `DATEPART`/`DATEDIFF`, `GROUP BY`
--
